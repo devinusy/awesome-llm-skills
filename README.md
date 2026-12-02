@@ -305,3 +305,32 @@ This repository is licensed under the Apache License 2.0.
 Individual skills may have different licenses - please check each skill's folder for specific licensing information.
 
 ---
+
+
+## SDK Installation
+
+### Maven
+```xml
+<dependency>
+  <groupId>com.example</groupId>
+  <artifactId>awesome-llm-skills-sdk</artifactId>
+  <version>1.2.0</version>
+</dependency>
+```
+
+### Gradle (Kotlin)
+```kotlin
+implementation("com.example:awesome-llm-skills-sdk:1.2.0")
+```
+
+### pip
+```bash
+pip install awesome-llm-skills-sdk
+```
+
+### npm
+```bash
+npm install @example/repo-sdk
+```
+
+All SDKs are auto-generated from OpenAPI — always in sync.
